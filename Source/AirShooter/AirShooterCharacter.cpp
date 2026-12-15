@@ -2,6 +2,9 @@
 
 
 #include "AirShooterCharacter.h"
+
+
+
 #include "AirAttributes.h"
 #include "AbilitySystemComponent.h"
 #include "AbilitySystemBlueprintLibrary.h"
@@ -243,7 +246,7 @@ void AAirShooterCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInpu
 		const FGameplayAbilityInputBinds Binds(
 			"Confirm", // Confirm target
 			"Cancel",  // Cancel target
-			"EAirAbilityInputID", // Enum name
+			FTopLevelAssetPath(StaticEnum<EAirAbilityInputID>()), // Enum path (5.8 no longer accepts a bare name string)
 			static_cast<int32>(EAirAbilityInputID::Confirm), // Enum value for "unbound"
 			static_cast<int32>(EAirAbilityInputID::Cancel) // Enum value for "movement abilities"
 		);

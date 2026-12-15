@@ -8,7 +8,7 @@ public class AirShooterEditorTarget : TargetRules
 	public AirShooterEditorTarget(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Editor;
-		DefaultBuildSettings = BuildSettingsVersion.V5;
+		DefaultBuildSettings = BuildSettingsVersion.V7;
 
 		ExtraModuleNames.AddRange( new string[] { "AirShooter" } );
 	}
